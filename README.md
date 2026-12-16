@@ -1,2 +1,1 @@
-# Trip_Planning_Application_Using_SpringBoot
-Complete SpringBoot Based Project Trip Planner
+# Complete SpringBoot Based Project Trip Planner
